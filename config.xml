@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config><settings><ga><tracking create="{x: alert(document.domain)}"/></ga></settings></config>
